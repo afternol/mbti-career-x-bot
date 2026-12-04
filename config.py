@@ -28,7 +28,7 @@ CONTENT_TYPES = {
     "site_lead":          4,  # サイト全体への誘導（URL付き）
     "quiz":               3,  # 診断クイズ形式
     # ── 第2陣（前回追加） ──
-    "case_story":         5,  # 相談事例風
+    "case_story":         0,  # 相談事例風（2026-12-04 停止：架空の相談事例を作らない）
     "work_env":           5,  # 職場環境ミスマッチ論
     "cognitive":          4,  # 認知機能解説
     "pair_compare":       4,  # 2タイプ比較
