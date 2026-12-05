@@ -1,12 +1,9 @@
 name: Tweet
 
 on:
-  schedule:
-    # 1日2回（2026-12-04 ユーザー指示。朝8時の枠は廃止）
-    # 昼枠: 12:00 JST = 03:00 UTC
-    - cron: '0 3 * * *'
-    # 夜枠: 20:00 JST = 11:00 UTC
-    - cron: '0 11 * * *'
+  # 定期実行（schedule）は使わない（2026-12-05）：GitHub の定期実行が8時間以上遅れたり飛ばされたりした。
+  # 投稿の時刻は、ユーザーの PC のタスクスケジューラ「MBTICareer_XPost」（12時・20時）が workflow_dispatch で指示する
+  #   （mbti-career/server/x_dispatch.ps1。0〜10分のランダムな待ち時間のあとに指示）
   workflow_dispatch:
     inputs:
       dry_run:
